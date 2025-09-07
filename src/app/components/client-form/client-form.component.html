@@ -1,0 +1,13 @@
+<div class="new-client">
+    <h3>{{ isCreate() ? "Create new client" : "Edit client" }}</h3>
+    <input type="text" placeholder="First name" [(ngModel)]="client().firstName" (ngModelChange)="validateForm()" />
+    <input type="text" placeholder="Last name" [(ngModel)]="client().lastName" (ngModelChange)="validateForm()" />
+    <input type="text" placeholder="Birthdate" [(ngModel)]="client().birthdate" (ngModelChange)="validateForm()" />
+    <label class="active-field">
+        <input id="activeState" type="checkbox" [(ngModel)]="client().isActive" (ngModelChange)="validateForm()" />
+        Active
+    </label>
+    <button [disabled]="!isFormValid()" (click)="isCreate() ? createClient() : updateClient()">
+        {{ isCreate() ? "Create client" : "Update client" }}
+    </button>
+</div>

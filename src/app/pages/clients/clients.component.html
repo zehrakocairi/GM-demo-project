@@ -1,0 +1,10 @@
+<div class="create-client">
+  <button style="font-size: 16px" (click)="showNewClientForm = true">Create client</button>
+</div>
+<div class="clients">
+  @if(showNewClientForm){
+  <app-client-form [client]="newClient()" (onClientCreated)="createClient()"></app-client-form>
+  }
+  <app-client-filter [(searchTerms)]="searchTerm" [(searchByActive)]="searchByActive"></app-client-filter>
+  <app-client-list [clients]="filteredClients()"></app-client-list>
+</div>

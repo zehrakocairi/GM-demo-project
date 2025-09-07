@@ -4,7 +4,7 @@ body {
     font-family: Helvetica, sans-serif;
 }
 
-input {
+input[type="text"] {
     width: 250px;
     height: 40px;
     margin: 8px;
@@ -21,7 +21,7 @@ button {
 .header {
     border-bottom: 1px solid #006175;
     text-align: center;
-    
+
     h1 {
         margin: 0;
         margin-bottom: 0px;

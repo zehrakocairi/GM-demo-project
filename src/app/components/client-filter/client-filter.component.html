@@ -1,0 +1,16 @@
+<div class="clients-filter">
+    <h3 class="clients-filter__title">Filter clients</h3>
+    <div class="flex-wrapper">
+        <div class="field-group">
+            <input class="filter-input" type="text" placeholder="Filter by client's name" [(ngModel)]="searchTerms"
+                aria-label="Filter by client name" />
+        </div>
+        <div class="filter-checkbox-wrapper">
+            <input id="filterCheckbox" type="checkbox" [(ngModel)]="searchByActive"
+                aria-labelledby="filterCheckboxLabel" />
+            <label id="filterCheckboxLabel" for="filterCheckbox" class="checkbox-label">Active only</label>
+            <button type="button" class="clear-btn" (click)="clearFilters()"
+                aria-label="Clear all filters">Clear</button>
+        </div>
+    </div>
+</div>

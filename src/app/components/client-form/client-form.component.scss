@@ -1,0 +1,11 @@
+.new-client {
+    padding: 8px 32px;
+    border: 1px solid #006175;
+    margin-bottom: 16px;
+}
+
+button[disabled] {
+    background-color: #cccccc;
+    border: 1px solid #cccccc;
+    cursor: not-allowed;
+}

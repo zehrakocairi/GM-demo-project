@@ -1,7 +1,7 @@
 import { NgModule } from "@angular/core";
 import { RouterModule, Routes } from "@angular/router";
-import { ClientsComponent } from "./clients.component";
-import { HomeComponenet } from "./home.component";
+import { ClientsComponent } from "./pages/clients/clients.component";
+import { HomeComponent } from "./pages/home/home.component";
 
 const routes: Routes = [
   {
@@ -10,7 +10,7 @@ const routes: Routes = [
   },
   {
     path: "",
-    component: HomeComponenet,
+    component: HomeComponent,
   },
 ];
 

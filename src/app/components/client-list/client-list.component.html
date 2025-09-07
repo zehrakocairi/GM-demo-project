@@ -1,0 +1,14 @@
+@for (client of clients(); track $index) {
+@if(client.id != null) {
+<div class="client-card">
+    <span> {{ client.firstName }} {{ client.lastName }} - {{ client.birthdate }} - {{ client.isActive }} </span>
+    <span>
+        <a (click)="editClient(client.id)">Edit</a>
+        <a style="padding-left: 8px" (click)="deleteClient(client.id)">Delete</a>
+    </span>
+</div>
+@if(showEditFormFor() == client.id) {
+<app-client-form [client]="client" (onClientUpdated)="updateClient(client.id)"></app-client-form>
+}
+}
+}
